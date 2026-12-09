@@ -1,10 +1,10 @@
-"""Late Again: The One-Line Excuse-Off entry."""
+"""Late Again: The One-Line Excuse-Off entry, build-ahead version."""
 
 import os
 
 EXCUSE = (
-    "Sorry I'm late: a toddler pressed all 14 elevator buttons, "
-    "then applauded himself at every floor."
+    "Sorry I'm late: I crossed a wedding shoot and now I'm grinning in "
+    "30 strangers' photos, coffee in hand, like I was invited."
 )
 
 
